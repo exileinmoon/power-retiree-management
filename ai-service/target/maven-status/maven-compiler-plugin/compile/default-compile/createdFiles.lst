@@ -1,0 +1,13 @@
+com\power\ai\entity\AiQaLog.class
+com\power\ai\entity\AiPolicyDoc.class
+com\power\ai\service\AiQaService.class
+com\power\ai\service\impl\AiPolicyServiceImpl.class
+com\power\ai\mapper\AiQaLogMapper.class
+com\power\ai\AiServiceApplication.class
+com\power\ai\service\AiPolicyService.class
+com\power\ai\service\impl\AiQaServiceImpl.class
+com\power\ai\vo\AskResponse.class
+com\power\ai\dto\AskRequest.class
+com\power\ai\controller\QaController.class
+com\power\ai\controller\PolicyController.class
+com\power\ai\mapper\AiPolicyDocMapper.class

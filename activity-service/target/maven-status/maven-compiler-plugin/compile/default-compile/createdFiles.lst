@@ -1,0 +1,14 @@
+com\power\activity\client\ArchiveClient.class
+com\power\activity\service\AcActivitySignupService.class
+com\power\activity\service\impl\AcActivitySignupServiceImpl.class
+com\power\activity\mapper\AcActivitySignupMapper.class
+com\power\activity\entity\AcActivitySignup.class
+com\power\activity\mapper\AcActivityMapper.class
+com\power\activity\entity\AcActivity.class
+com\power\activity\service\impl\AcActivityServiceImpl.class
+com\power\activity\ActivityServiceApplication.class
+com\power\activity\dto\RetireeSimpleDTO.class
+com\power\activity\dto\SignupRequest.class
+com\power\activity\controller\ActivitySignupController.class
+com\power\activity\service\AcActivityService.class
+com\power\activity\controller\ActivityController.class

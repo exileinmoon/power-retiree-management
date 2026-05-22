@@ -1,0 +1,55 @@
+server:
+  port: 8080
+
+jwt:
+  secret: "ChangeMe-For-Production-Please"
+  expiration-ms: 7200000
+
+security:
+  whitelist: "/system/auth/login,/actuator/**"
+
+spring:
+  main:
+    web-application-type: reactive
+  cloud:
+    gateway:
+      httpclient:
+        connect-timeout: 10000
+        response-timeout: 30s
+      routes:
+        - id: system-service
+          uri: lb://system-service
+          predicates:
+            - Path=/system/**
+          filters:
+            - StripPrefix=1
+        - id: archive-service
+          uri: lb://archive-service
+          predicates:
+            - Path=/archive/**
+          filters:
+            - StripPrefix=1
+        - id: salary-service
+          uri: lb://salary-service
+          predicates:
+            - Path=/salary/**
+          filters:
+            - StripPrefix=1
+        - id: activity-service
+          uri: lb://activity-service
+          predicates:
+            - Path=/activity/**
+          filters:
+            - StripPrefix=1
+        - id: ai-service
+          uri: lb://ai-service
+          predicates:
+            - Path=/ai/**
+          filters:
+            - StripPrefix=1
+
+logging:
+  level:
+    root: INFO
+    org.springframework.cloud.gateway: INFO
+

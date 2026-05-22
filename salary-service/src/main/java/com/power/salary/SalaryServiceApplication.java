@@ -1,0 +1,19 @@
+package com.power.salary;
+
+import org.mybatis.spring.annotation.MapperScan;
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.cloud.openfeign.EnableFeignClients;
+
+/**
+ * 待遇核算服务启动类（第三优先级基础框架）。
+ */
+@SpringBootApplication(scanBasePackages = "com.power")
+@MapperScan("com.power.salary.mapper")
+@EnableFeignClients(basePackages = "com.power.salary.client")
+public class SalaryServiceApplication {
+
+    public static void main(String[] args) {
+        SpringApplication.run(SalaryServiceApplication.class, args);
+    }
+}

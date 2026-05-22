@@ -1,0 +1,27 @@
+server:
+  port: 9005
+
+spring:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/power_retiree_mgmt?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  redis:
+    host: 127.0.0.1
+    port: 6379
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      id-type: input
+
+ai:
+  llm:
+    base-url: "https://ark.cn-beijing.volces.com"
+    chat-path: "/api/v3/chat/completions"
+    api-key: "${AI_LLM_API_KEY:${ARK_API_KEY:}}"
+    model: "${AI_LLM_MODEL:doubao-1.5-pro-32k-250115}"
+    timeout-seconds: 30

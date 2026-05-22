@@ -1,0 +1,13 @@
+A:\biyesheji\ai-service\src\main\java\com\power\ai\mapper\AiPolicyDocMapper.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\service\impl\AiQaServiceImpl.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\mapper\AiQaLogMapper.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\entity\AiQaLog.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\service\impl\AiPolicyServiceImpl.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\service\AiQaService.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\dto\AskRequest.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\controller\PolicyController.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\vo\AskResponse.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\AiServiceApplication.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\controller\QaController.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\entity\AiPolicyDoc.java
+A:\biyesheji\ai-service\src\main\java\com\power\ai\service\AiPolicyService.java

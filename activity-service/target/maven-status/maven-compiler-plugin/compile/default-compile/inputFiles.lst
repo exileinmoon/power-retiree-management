@@ -1,0 +1,14 @@
+A:\biyesheji\activity-service\src\main\java\com\power\activity\dto\SignupRequest.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\service\impl\AcActivityServiceImpl.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\ActivityServiceApplication.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\entity\AcActivitySignup.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\mapper\AcActivityMapper.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\controller\ActivitySignupController.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\dto\RetireeSimpleDTO.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\service\impl\AcActivitySignupServiceImpl.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\service\AcActivityService.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\controller\ActivityController.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\client\ArchiveClient.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\service\AcActivitySignupService.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\mapper\AcActivitySignupMapper.java
+A:\biyesheji\activity-service\src\main\java\com\power\activity\entity\AcActivity.java
